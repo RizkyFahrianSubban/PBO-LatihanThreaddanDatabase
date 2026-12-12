@@ -105,7 +105,7 @@ Simpan gambar di folder `docs/`, lalu ubah nama file di bawah sesuai gambar Anda
 |---|---|
 | ![Tampilan awal](docs/01-tampilan-awal.png) | ![Menyimpan](docs/02-menyimpan.png) |
 
-| Peringatan stok menipis | Pesan error / rollback |
+| Pemberitahuan stok aman | Pesan error / rollback |
 |---|---|
 | ![Monitor stok](docs/03-monitor-stok.png) | ![Error](docs/04-error.png) |
 
